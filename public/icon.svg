@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="48%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0fdfa"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square app icon background -->
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Subtle inner border highlight -->
+  <rect x="10" y="10" width="492" height="492" rx="102" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="6"/>
+  <!-- Calendar / tracker card -->
+  <rect x="96" y="108" width="320" height="304" rx="44" fill="url(#card)"/>
+  <!-- Top calendar rings -->
+  <rect x="172" y="76" width="28" height="62" rx="14" fill="#ecfdf5"/>
+  <rect x="312" y="76" width="28" height="62" rx="14" fill="#ecfdf5"/>
+  <!-- Mini habit progress dots -->
+  <rect x="148" y="164" width="46" height="22" rx="11" fill="#10b981" fill-opacity="0.22"/>
+  <rect x="208" y="164" width="46" height="22" rx="11" fill="#10b981" fill-opacity="0.45"/>
+  <rect x="268" y="164" width="46" height="22" rx="11" fill="#10b981" fill-opacity="0.72"/>
+  <rect x="328" y="164" width="36" height="22" rx="11" fill="#10b981"/>
+  <!-- Main checkmark circle -->
+  <circle cx="256" cy="296" r="80" fill="#10b981"/>
+  <path d="M214 298 L244 328 L302 266" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

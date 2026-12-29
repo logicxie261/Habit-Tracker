@@ -1,0 +1,6 @@
+{
+  "name": "90 Hari Challenge",
+  "description": "Habit Tracker 90 Hari Challenge bergaya PWA yang bisa diinstall dan digunakan secara offline di perangkat Anda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
